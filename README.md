@@ -1,5 +1,7 @@
-# Duran Hsieh
+# ECO-SYS Secure SDLC Toolkit
 
-![ Duran Hsieh ](https://github.com/matsurigoto.png?size=200)
+**Domain:** Defensive cybersecurity
 
-GitHub profile: https://github.com/matsurigoto
+**Project concept:** Support secure development, asset visibility, access controls, policy checks, privacy, and incident readiness.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
