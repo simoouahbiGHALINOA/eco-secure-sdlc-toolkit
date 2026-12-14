@@ -78,3 +78,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-secure-sdlc-toolkit) | [README](https://github.com/simoouahbiGHALINOA/eco-secure-sdlc-toolkit#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-secure-sdlc-toolkit/blob/main/LICENSE)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Secure Sdlc Toolkit
+
+**About 🧭:** Secure SDLC Toolkit is an ECO-SYS project concept 🧩 for Defensive cybersecurity, documented in a dedicated repository.
+
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-secure-sdlc-toolkit/](https://simoouahbighalinoa.github.io/eco-secure-sdlc-toolkit/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🍿
+
+🦋 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
