@@ -1,5 +1,5 @@
 {
-  "name": "eco-secure-sdlc-toolkit",
+  "name": "@eco/secure-sdlc-toolkit",
   "version": "1.0.0",
   "private": true,
   "type": "module",
